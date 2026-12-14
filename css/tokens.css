@@ -1,0 +1,26 @@
+:root {
+  --ink: #142033;
+  --ink-soft: #4a596c;
+  --paper: #f6f1e7;
+  --paper-deep: #ebe3d4;
+  --white: #fffdf8;
+  --line: #e0d6c6;
+  --line-strong: #cfc3ae;
+  --teal: #146154;
+  --teal-deep: #0e332e;
+  --teal-soft: #e6f3ef;
+  --copper: #b8431f;
+  --copper-deep: #8c3116;
+  --good-bg: #e5f6ec;
+  --good-fg: #0d5c34;
+  --warn-bg: #fbf3dc;
+  --warn-fg: #7a4d09;
+  --bad-bg: #fdecea;
+  --bad-fg: #9b2219;
+  --shadow: 0 20px 50px rgba(20, 32, 51, 0.08);
+  --shadow-tight: 0 1px 0 rgba(20, 32, 51, 0.04);
+  --serif: "Fraunces", "Iowan Old Style", Palatino, "Palatino Linotype", serif;
+  --sans: "Outfit", "Segoe UI", Helvetica, Arial, sans-serif;
+  --radius: 14px;
+  --header: 72px;
+}

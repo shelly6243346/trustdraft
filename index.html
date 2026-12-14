@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrustDraft — Security questionnaires from your approved answers</title>
+  <meta name="description" content="TrustDraft is a security questionnaire desk for small B2B SaaS teams. Import a SIG Lite, CAIQ, or custom spreadsheet, draft answers from your approved library, and review the uncertain ones before you send.">
+  <meta name="theme-color" content="#0e332e">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,620;1,9..144,520&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="site">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;width:min(1120px, calc(100% - 40px));">
+      <a class="brand" href="index.html">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#0e332e"/>
+          <path fill="#f6f1e7" d="M8.8 8.2h8.6L23 13.2V23a1.6 1.6 0 0 1-1.6 1.6H10.4A1.6 1.6 0 0 1 8.8 23V9.8c0-.9.7-1.6 1.6-1.6Z"/>
+          <path d="M17.2 8.4V13H22.6" fill="none" stroke="#0e332e" stroke-width="1.3"/>
+          <path d="M11.3 18.7l2.4 2.4 5.1-5.5" fill="none" stroke="#b8431f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        Trust<em>Draft</em>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#problem">Problem</a>
+        <a href="#features">Features</a>
+        <a href="#how">How it works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-cta">
+        <a class="btn btn-ghost" href="app/index.html">Open the app</a>
+        <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow">For B2B SaaS teams without a security hire</p>
+          <h1>Answer the security questionnaire from your own approved library.</h1>
+          <p class="lede">When a prospect sends a SIG Lite, a CAIQ, or a spreadsheet of AI due-diligence questions, TrustDraft drafts every line from answers you have already approved, scores the match, and cites the source. Uncertain lines go to a person before they leave the building.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#waitlist">Join the waitlist</a>
+            <a class="btn btn-secondary" href="app/index.html">Try the demo</a>
+          </div>
+          <p class="hero-note">The demo is a fictional desk for Example Co. Drafts run in your browser against the sample library. Nothing is uploaded.</p>
+          <ul class="audience">
+            <li>Founder-led sales</li>
+            <li>Sales engineers</li>
+            <li>Teams of about 5–100 people</li>
+          </ul>
+        </div>
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar">
+            <span><strong>Northwind Financial</strong> · sample prospect</span>
+            <span>Due Dec 19</span>
+          </div>
+          <div class="mock-list">
+            <div class="mock-row">
+              <p>Is customer data encrypted at rest?</p>
+              <div class="mock-meta"><span class="pill pill-high">High · 96</span><span>Information Security Policy</span><span class="pill pill-neutral">Approved</span></div>
+            </div>
+            <div class="mock-row">
+              <p>Do you have a SOC 2 report?</p>
+              <div class="mock-meta"><span class="pill pill-high">High · 96</span><span>SOC 2 report status</span><span class="pill pill-medium">Needs review</span></div>
+            </div>
+            <div class="mock-row">
+              <p>What is the charter of your board risk committee?</p>
+              <div class="mock-meta"><span class="pill pill-low">Low · no close source</span><span class="pill pill-low">Assign an owner</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="problem">
+      <div class="wrap">
+        <p class="eyebrow">The problem</p>
+        <h2>The review stalls because the answers are scattered.</h2>
+        <p class="section-intro">Enterprise buyers ask the same hard questions in a new file every time. A small team can know the truth and still lose a week reconstructing it.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>The file shows up late</h3>
+            <p>SIG Lite, CAIQ, a custom Excel, or a fresh set of AI-vendor questions lands with a procurement deadline. The deal is waiting on a document, not on the product.</p>
+          </article>
+          <article class="card">
+            <h3>The truth already exists</h3>
+            <p>Encryption, access, subprocessors, incident notice, and whether you train on customer data are already written down — in a policy, a prior reply, or a commitment someone was careful about.</p>
+          </article>
+          <article class="card">
+            <h3>The founder becomes the queue</h3>
+            <p>Without a security team, the founder and a sales engineer hunt through inboxes. Low-confidence guesses and “we’ll get back to you” are how a review slips.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="wrap">
+        <p class="eyebrow">The desk</p>
+        <h2>A place for the answer, the evidence, and the person who owns it.</h2>
+        <p class="section-intro">TrustDraft is not a blank chatbot. It drafts from a library you approve, and it shows its work.</p>
+        <div class="feature-grid">
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4.5h10.5L19 8v11.5H5z"/><path d="M15 4.5V8h4"/><path d="M8 12h8M8 16h6"/></svg>
+            </div>
+            <h3>Answer library</h3>
+            <p>Approved answers with tags, an owner, and a last-reviewed date. Stale entries are marked so you do not send last year’s subprocessors.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7.5h16v11H4z"/><path d="M8 7.5V5.5h8v2"/></svg>
+            </div>
+            <h3>Evidence beside the claim</h3>
+            <p>SOC 2 status, policies, the subprocessor list, and the AI no-training commitment sit next to the sentence that depends on them.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M12 8v4l3 2"/></svg>
+            </div>
+            <h3>Confidence and a citation</h3>
+            <p>Every draft carries a score and the library entry it came from. A weak match is labeled as a weak match, not dressed up as a finished answer.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="9" r="2.2"/><circle cx="16" cy="9" r="2.2"/><path d="M4.5 17c.6-2 2.2-3 3.5-3s2.9 1 3.5 3M12.5 17c.6-2 2.2-3 3.5-3s2.9 1 3.5 3"/></svg>
+            </div>
+            <h3>Review routing</h3>
+            <p>Low-confidence questions are assigned to an owner. Comments stay on the line, so the next questionnaire does not restart the argument.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 4v10"/><path d="M8 10l4 4 4-4"/><path d="M5 19h14"/></svg>
+            </div>
+            <h3>Export the finished file</h3>
+            <p>Download a CSV the prospect can drop into their sheet, or open a print-friendly view when they asked for a PDF-style packet.</p>
+          </article>
+          <article class="feature">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.2 2.4 2.2 13.6 0 16M12 4c-2.2 2.4-2.2 13.6 0 16"/></svg>
+            </div>
+            <h3>A public Trust Center</h3>
+            <p>Publish the same story prospects ask for: how you secure data, where the SOC 2 stands, who the subprocessors are, and what you will not train on.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how">
+      <div class="wrap">
+        <p class="eyebrow">How it works</p>
+        <h2>Four steps between the inbox and a finished review.</h2>
+        <div class="steps">
+          <article class="step">
+            <span class="step-num">1</span>
+            <h3>Approve the library</h3>
+            <p>Write the answers you are willing to stand behind, tag them, and attach the evidence they rely on. Name an owner and a review date.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">2</span>
+            <h3>Import the questionnaire</h3>
+            <p>Paste the questions or drop in a CSV. The desk drafts each line locally by matching it to the library. No account, no upload.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">3</span>
+            <h3>Review the uncertain lines</h3>
+            <p>High-confidence drafts are ready to read. Low-confidence ones are routed to an owner, edited, and approved in the open.</p>
+          </article>
+          <article class="step">
+            <span class="step-num">4</span>
+            <h3>Export and publish</h3>
+            <p>Send the CSV or the print view. Keep the Trust Center in step with the same claims, so the next prospect is not starting from zero.</p>
+          </article>
+        </div>
+        <div class="band" style="margin-top:36px">
+          <div>
+            <h2>Open the sample desk.</h2>
+            <p>Example Co, three fictional prospects, and a library of approved answers are already loaded. Edit them. Then reset when you want the original sample back.</p>
+          </div>
+          <a class="btn btn-primary" href="app/index.html">Try the demo</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <p class="eyebrow">Example pricing</p>
+        <h2>Illustrative tiers, not a checkout.</h2>
+        <p class="section-intro">The prices below are hypothetical examples of how a desk like this could be packaged for a small software company. TrustDraft is not taking payment, and these figures are not a quote or a live offer.</p>
+        <div class="price-grid">
+          <article class="price">
+            <p class="example-tag">Example price</p>
+            <h3>Desk</h3>
+            <p class="amount">$79 <span>/ month</span></p>
+            <p>For a founder answering the first enterprise reviews.</p>
+            <ul>
+              <li>1 product in the example</li>
+              <li>3 active questionnaires</li>
+              <li>Answer library and evidence list</li>
+              <li>CSV export</li>
+            </ul>
+          </article>
+          <article class="price featured">
+            <p class="example-tag">Example price · typical team</p>
+            <h3>Team</h3>
+            <p class="amount">$199 <span>/ month</span></p>
+            <p>For a founder and a sales engineer sharing one desk.</p>
+            <ul>
+              <li>Unlimited questionnaires in the example</li>
+              <li>Owner routing and comments</li>
+              <li>Trust Center page</li>
+              <li>Stale-answer warnings</li>
+            </ul>
+          </article>
+          <article class="price">
+            <p class="example-tag">Example price</p>
+            <h3>Company</h3>
+            <p class="amount">$449 <span>/ month</span></p>
+            <p>For a team that answers security reviews every week.</p>
+            <ul>
+              <li>Multiple products in the example</li>
+              <li>Shared library across the team</li>
+              <li>Review history</li>
+              <li>Onboarding help in the example package</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="wrap">
+        <p class="eyebrow">FAQ</p>
+        <h2>Straight answers.</h2>
+        <div class="faq" style="margin-top:22px">
+          <details>
+            <summary>Does the demo send my questionnaire to an AI service?</summary>
+            <p>No. Drafts in this demo are matched on your machine against the answer library stored in this browser. There is no API key and no upload. A production desk could use a model, but only against answers you had already approved.</p>
+          </details>
+          <details>
+            <summary>Which questionnaires can I import?</summary>
+            <p>Paste questions one per line, or choose a CSV with a question column and an optional section column. That covers the shape of a SIG Lite, a CAIQ-style sheet, or a custom spreadsheet once you export it to CSV.</p>
+          </details>
+          <details>
+            <summary>Where does the waitlist go?</summary>
+            <p>Only into localStorage in this browser. The form checks the name, email, and company, then shows a confirmation. It does not contact a server. Clearing site data removes it.</p>
+          </details>
+          <details>
+            <summary>Are the prices real?</summary>
+            <p>No. Desk, Team, and Company are labeled example prices so you can see a possible package. There is no checkout.</p>
+          </details>
+          <details>
+            <summary>Is Example Co a real company?</summary>
+            <p>No. Example Co, Northwind Financial, Helios Health, and Lumen Commerce are sample data so you can click through a review without using a real customer.</p>
+          </details>
+          <details>
+            <summary>Can I undo my edits in the demo?</summary>
+            <p>Yes. The desk has a Reset sample data control. It restores the original Example Co library, evidence, and questionnaires in this browser.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="waitlist">
+      <div class="wrap">
+        <div class="waitlist">
+          <div>
+            <p class="eyebrow">Waitlist</p>
+            <h2>Get a note when a real desk opens.</h2>
+            <p class="section-intro">Leave a work email if you answer security reviews for a small B2B product. This form only stores the request on this computer.</p>
+          </div>
+          <form id="waitlist-form" novalidate>
+            <div class="form-grid">
+              <div id="waitlist-alert" class="alert" role="alert" hidden></div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="waitlist-name">Name</label>
+                  <input id="waitlist-name" name="name" autocomplete="name" required aria-describedby="waitlist-name-error">
+                  <p class="field-error" id="waitlist-name-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="waitlist-email">Work email</label>
+                  <input id="waitlist-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="waitlist-email-error">
+                  <p class="field-error" id="waitlist-email-error" hidden></p>
+                </div>
+              </div>
+              <div class="form-row">
+                <div class="field">
+                  <label for="waitlist-company">Company</label>
+                  <input id="waitlist-company" name="company" autocomplete="organization" required aria-describedby="waitlist-company-error">
+                  <p class="field-error" id="waitlist-company-error" hidden></p>
+                </div>
+                <div class="field">
+                  <label for="waitlist-role">Role <span class="hint">(optional)</span></label>
+                  <select id="waitlist-role" name="role">
+                    <option value="">Choose a role</option>
+                    <option>Founder</option>
+                    <option>Sales engineer</option>
+                    <option>Security</option>
+                    <option>Other</option>
+                  </select>
+                </div>
+              </div>
+              <button class="btn btn-primary" type="submit">Join the waitlist</button>
+              <p class="hint">Stored locally as <span lang="en">trustdraft.waitlist</span>. You can remove it by clearing this site’s data.</p>
+              <div id="waitlist-success" class="success" role="status" tabindex="-1" hidden></div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 TrustDraft. A product demo. Example Co and every prospect in the desk are fictional.</p>
+      <nav class="footer-links" aria-label="Legal">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="app/index.html#/trust">Sample Trust Center</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="js/waitlist.js"></script>
+</body>
+</html>
